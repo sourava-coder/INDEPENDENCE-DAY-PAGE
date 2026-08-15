@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>80 Years of Azaadi &mdash; Independence Day</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Work+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="independence.css">
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="chakra-mark" aria-hidden="true">
+      <svg viewBox="0 0 100 100"><use href="#chakraSymbol"></use></svg>
+    </div>
+    <span class="topbar-label">15 AUGUST 2026</span>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="kite-field" aria-hidden="true">
+      <svg class="kite k1" viewBox="0 0 60 60"><polygon points="30,0 60,30 30,60 0,30" /><line x1="30" y1="60" x2="20" y2="90" class="kite-tail"/></svg>
+      <svg class="kite k2" viewBox="0 0 60 60"><polygon points="30,0 60,30 30,60 0,30" /><line x1="30" y1="60" x2="42" y2="88" class="kite-tail"/></svg>
+      <svg class="kite k3" viewBox="0 0 60 60"><polygon points="30,0 60,30 30,60 0,30" /><line x1="30" y1="60" x2="18" y2="86" class="kite-tail"/></svg>
+    </div>
+
+    <div class="hero-chakra" aria-hidden="true">
+      <svg viewBox="0 0 200 200"><use href="#chakraSymbol"></use></svg>
+    </div>
+
+    <div class="hero-content">
+      <p class="eyebrow">Swatantrata Diwas</p>
+      <h1>80 Years<br>of <span class="azaadi">Azaadi</span></h1>
+      <p class="hero-date"><span>15 Aug 1947</span><span class="dash">&mdash;</span><span>15 Aug 2026</span></p>
+      <p class="hero-sub">Seventy-nine years ago, a nation rose from three centuries of colonial rule to write its own future. Today, we remember the price of that freedom &mdash; and the promise it carries forward.</p>
+    </div>
+
+    <button class="scroll-cue" onclick="document.getElementById('flagSection').scrollIntoView({behavior:'smooth'})" aria-label="Scroll to flag hoisting">
+      <span></span>
+    </button>
+  </section>
+
+ 
+
+  <!-- TIMELINE -->
+  <section class="timeline-section">
+    <p class="section-eyebrow">The Long Road</p>
+    <h2 class="section-title">How Freedom Was Won</h2>
+
+    <div class="timeline">
+      <div class="tl-item">
+        <span class="tl-year">1857</span>
+        <div class="tl-body">
+          <h3>The First War of Independence</h3>
+          <p>A widespread uprising against East India Company rule marks the earliest large-scale resistance to colonial power.</p>
+        </div>
+      </div>
+      <div class="tl-item">
+        <span class="tl-year">1885</span>
+        <div class="tl-body">
+          <h3>Indian National Congress Founded</h3>
+          <p>A political platform forms to channel growing demands for self-governance into an organised movement.</p>
+        </div>
+      </div>
+      <div class="tl-item">
+        <span class="tl-year">1930</span>
+        <div class="tl-body">
+          <h3>The Salt March</h3>
+          <p>Gandhi walks 240 miles to the sea to defy the British salt tax, turning civil disobedience into a mass movement.</p>
+        </div>
+      </div>
+      <div class="tl-item">
+        <span class="tl-year">1942</span>
+        <div class="tl-body">
+          <h3>Quit India Movement</h3>
+          <p>"Do or Die" becomes the call as the demand shifts from reform to an unconditional end to British rule.</p>
+        </div>
+      </div>
+      <div class="tl-item tl-final">
+        <span class="tl-year">1947</span>
+        <div class="tl-body">
+          <h3>Independence Day</h3>
+          <p>At midnight on 15 August, India awakens to life and freedom for the first time in nearly two hundred years.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUOTES -->
+  <section class="quote-section">
+    <p class="section-eyebrow">In Their Words</p>
+    <div class="quote-carousel">
+      <blockquote class="quote active" data-index="0">
+        <p>"Freedom is not worth having if it does not include the freedom to make mistakes."</p>
+        <cite>Mahatma Gandhi</cite>
+      </blockquote>
+      <blockquote class="quote" data-index="1">
+        <p>"Long years ago we made a tryst with destiny, and now the time comes when we shall redeem our pledge."</p>
+        <cite>Jawaharlal Nehru</cite>
+      </blockquote>
+      <blockquote class="quote" data-index="2">
+        <p>"Give me blood, and I shall give you freedom."</p>
+        <cite>Netaji Subhas Chandra Bose</cite>
+      </blockquote>
+      <blockquote class="quote" data-index="3">
+        <p>"It does not matter who among us lives and who dies; what matters is that our ideas should prevail."</p>
+        <cite>Bhagat Singh</cite>
+      </blockquote>
+    </div>
+    <div class="quote-dots" id="quoteDots"></div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="footer-chakra" aria-hidden="true">
+      <svg viewBox="0 0 100 100"><use href="#chakraSymbol"></use></svg>
+    </div>
+    <p>Jai Hind.</p>
+  </footer>
+
+  <!-- shared chakra symbol definition -->
+  <svg width="0" height="0" style="position:absolute">
+    <defs>
+      <g id="chakraSymbol">
+        <circle cx="50" cy="50" r="46" fill="none" stroke="currentColor" stroke-width="2"/>
+        <circle cx="50" cy="50" r="3" fill="currentColor"/>
+        <g id="defsSpokes"></g>
+      </g>
+    </defs>
+  </svg>
+
+<script src="independence.js"></script>
+</body>
+</html>
