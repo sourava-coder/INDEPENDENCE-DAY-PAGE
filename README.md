@@ -43,4 +43,4 @@ npx serve .
 - **Quotes:** add/remove `<blockquote class="quote">` elements — the carousel and dots generate automatically from however many are present
 
 ---
-Made by [Storymint Studio](https://instagram.com/storymint.studio)
+Made by [sourava-coder](https://instagram.com/still.sourav_.99)
